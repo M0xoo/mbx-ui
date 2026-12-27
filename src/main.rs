@@ -2,6 +2,7 @@
 //! `mbx run` opens the window; `mbx run -- --snap now.png --scene now` renders it headless.
 
 mod data;
+mod demo;
 mod screens;
 mod ui;
 
@@ -211,6 +212,10 @@ fn main() {
     let spec = AppSpec::<State> {
         min_size: Some((900.0, 560.0)),
         scenes: &[
+            ("demo-now", demo::now),
+            ("demo-history", demo::history),
+            ("demo-storage", demo::storage),
+            ("demo-settings", demo::settings),
             ("now", load),
             ("history", |s| {
                 load(s);

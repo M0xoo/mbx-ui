@@ -2,6 +2,9 @@
 name = "mbx-ui"
 version = "0.1.0"
 edition = "2024"
+description = "A native window onto mbx, the Rust build cache"
+license = "MIT"
+repository = "https://github.com/M0xoo/mbx-ui"
 
 [dependencies]
 rune = { git = "https://github.com/anomalyco/rune", rev = "6572075011096c3cb4b4ab8d0674c5dcbf933767" }
